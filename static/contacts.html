@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — Radmir E</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html"><img src="img/logo.png" alt="Radmir E — магазин электроники, на главную" width="80" height="80"></a>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="cart.html">Корзина</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="profile.html">Профиль</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Контакты</h1>
+    <p><em>Radmir E — электроника, в которой я лично не уверен.</em></p>
+    <div class="contacts-layout">
+      <section>
+        <h2>Как нас найти</h2>
+        <address>
+          <p>Адрес: г.Санкт-Петербург, ул.Неизвестная, д.6</p>
+          <p>Телефон: <a href="tel:+79870500246">+7(987)0500246</a></p>
+          <p>Почта: <a href="mailto:otmivdeneg@yande.ru">otmivdeneg@yande.ru</a></p>
+        </address>
+        <h3>Режим работы</h3>
+        <ul>
+          <li>Пн–Пт: с 10:00 до 20:00</li>
+          <li>Сб–Вс: с 11:00 до 18:00</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Напишите нам</h2>
+        <form id="feedback-form" action="contacts.html" method="post" novalidate>
+          <label for="name">Ваше имя</label>
+          <input type="text" id="name" name="name" class="field" minlength="2" maxlength="40" required aria-describedby="name-error">
+          <p class="error is-hidden" id="name-error"></p>
+          <label for="email">Электронная почта</label>
+          <input type="email" id="email" name="email" class="field" required aria-describedby="email-error">
+          <p class="error is-hidden" id="email-error"></p>
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message" class="field" minlength="10" required aria-describedby="message-error"></textarea>
+          <p class="error is-hidden" id="message-error"></p>
+          <button type="submit">Отправить</button>
+        </form>
+        <p id="feedback-status" class="success is-hidden"></p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>© Radmir E, магазин электроники</p>
+    <p>Все товары у меня в наличии нет</p>
+  </footer>
+</body>
+</html>

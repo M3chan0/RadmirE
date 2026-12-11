@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+.env
+.env.*
+!.env.example
+
+radmir.db
+*.db
+data/
+
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Корзина — Radmir E</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html"><img src="img/logo.png" alt="Radmir E — магазин электроники, на главную" width="80" height="80"></a>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="cart.html">Корзина</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="profile.html">Профиль</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Корзина</h1>
+    <p id="cart-load-status" class="is-hidden"></p>
+    <button type="button" id="cart-retry" class="is-hidden">Повторить</button>
+    <p id="cart-empty" class="is-hidden">Корзина пуста. <a href="catalog.html">Перейти в каталог</a></p>
+    <form id="cart-form" action="cart.html" method="post" class="is-hidden" novalidate>
+      <h2>Товары в корзине</h2>
+      <ul class="cart-list" id="cart-list"></ul>
+      <p class="cart-total">Итого: <strong id="cart-total">0 ₽</strong></p>
+      <p id="cart-error" class="error is-hidden"></p>
+      <p id="cart-login-hint" class="is-hidden"><a href="profile.html">Войти или зарегистрироваться</a></p>
+      <button type="submit">Оформить заказ</button>
+      <button type="button" id="cart-clear">Очистить корзину</button>
+    </form>
+    <p id="cart-status" class="success is-hidden"></p>
+    <p><a href="catalog.html">Продолжить покупки</a></p>
+
+    <template id="cart-item-template">
+      <li class="cart-item">
+        <p><strong class="cart-item__name"></strong></p>
+        <p>Цена: <span class="cart-item__price"></span></p>
+        <label class="cart-item__label">Количество</label>
+        <input type="number" class="qty" value="1" min="1" max="99">
+        <p>Сумма: <strong class="cart-item__sum"></strong></p>
+        <button type="button" class="cart-item__remove">Убрать из корзины</button>
+      </li>
+    </template>
+  </main>
+  <footer class="site-footer">
+    <p>© Radmir E, магазин электроники</p>
+    <p>Все товары у меня в наличии нет</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+  <script src="js/app.js" defer></script>
+  <title>Профиль — Radmir E</title>
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html"><img src="img/logo.png" alt="Radmir E — магазин электроники, на главную" width="80" height="80"></a>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="cart.html">Корзина</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="profile.html">Профиль</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Профиль</h1>
+    <p id="profile-status">Проверяем вход…</p>
+    <section id="guest-box" class="is-hidden">
+      <div class="auth-layout">
+        <section>
+          <h2>Вход</h2>
+          <form id="login-form" novalidate>
+            <label for="login-email">Электронная почта</label>
+            <input type="email" id="login-email" name="email" class="field" required aria-describedby="login-email-error">
+            <p class="error is-hidden" id="login-email-error"></p>
+            <label for="login-password">Пароль</label>
+            <input type="password" id="login-password" name="password" class="field" required aria-describedby="login-password-error">
+            <p class="error is-hidden" id="login-password-error"></p>
+            <p class="error form-error is-hidden"></p>
+            <button type="submit">Войти</button>
+          </form>
+        </section>
+        <section>
+          <h2>Регистрация</h2>
+          <form id="register-form" novalidate>
+            <label for="register-name">Имя</label>
+            <input type="text" id="register-name" name="name" class="field" minlength="2" maxlength="40" required aria-describedby="register-name-error">
+            <p class="error is-hidden" id="register-name-error"></p>
+            <label for="register-email">Электронная почта</label>
+            <input type="email" id="register-email" name="email" class="field" required aria-describedby="register-email-error">
+            <p class="error is-hidden" id="register-email-error"></p>
+            <label for="register-password">Пароль (не меньше 8 символов)</label>
+            <input type="password" id="register-password" name="password" class="field" minlength="8" maxlength="72" required aria-describedby="register-password-error">
+            <p class="error is-hidden" id="register-password-error"></p>
+            <p class="error form-error is-hidden"></p>
+            <button type="submit">Зарегистрироваться</button>
+          </form>
+        </section>
+      </div>
+    </section>
+    <section id="user-box" class="is-hidden">
+      <h2>Мои данные</h2>
+      <ul>
+        <li><strong>Имя:</strong> <span id="user-name"></span></li>
+        <li><strong>Почта:</strong> <span id="user-email"></span></li>
+        <li><strong>Дата регистрации:</strong> <span id="user-date"></span></li>
+      </ul>
+      <button type="button" id="logout-btn">Выйти</button>
+      <h2>Мои заказы</h2>
+      <p id="orders-status" class="is-hidden"></p>
+      <ul class="cart-list" id="orders-list"></ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>© Radmir E, магазин электроники</p>
+    <p>Все товары у меня в наличии нет</p>
+  </footer>
+</body>
+</html>

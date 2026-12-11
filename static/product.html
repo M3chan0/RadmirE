@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iPhone 17 — Radmir E</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html"><img src="img/logo.png" alt="Radmir E — магазин электроники, на главную" width="80" height="80"></a>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="cart.html">Корзина</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="profile.html">Профиль</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <p id="product-status">Загружаем товар…</p>
+    <button type="button" id="product-retry" class="is-hidden">Повторить</button>
+    <div id="product-box" class="is-hidden">
+      <article class="product">
+        <figure>
+          <img id="product-image" src="img/logo.png" alt="" width="600" height="400">
+          <figcaption id="product-caption"></figcaption>
+        </figure>
+        <div>
+          <h1 id="product-name">Товар</h1>
+          <p><strong id="product-price"></strong></p>
+          <p id="product-stock"></p>
+          <button type="button" class="card__btn" id="product-cart-btn">В корзину</button>
+          <h2>Описание</h2>
+          <p id="product-description"></p>
+        </div>
+      </article>
+      <section id="currency" data-price="0">
+        <h2>Цена в других валютах</h2>
+        <p id="currency-status">Загружаем курс валют…</p>
+        <ul id="currency-list" class="is-hidden"></ul>
+        <button type="button" id="currency-retry" class="is-hidden">Повторить</button>
+      </section>
+      <section>
+        <h2>Характеристики</h2>
+        <ul id="product-specs"></ul>
+      </section>
+    </div>
+    <p><a href="catalog.html">Вернуться в каталог</a></p>
+  </main>
+  <footer class="site-footer">
+    <p>© Radmir E, магазин электроники</p>
+    <p>Все товары у меня в наличии нет</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+  <script src="js/app.js" defer></script>
+  <title>Главная — Radmir E</title>
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html"><img src="img/logo.png" alt="Radmir E — магазин электроники, на главную" width="80" height="80"></a>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="cart.html">Корзина</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="profile.html">Профиль</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Radmir E — магазин электроники</h1>
+      <p>Ноутбуки, смартфоны, наушники и смарт-часы.</p>
+      <a href="catalog.html" class="button-link">Перейти в каталог</a>
+    </section>
+    <section>
+      <h2>Что у нас есть</h2>
+      <ul class="categories">
+        <li>Ноутбуки</li>
+        <li>Смартфоны</li>
+        <li>Беспроводные наушники</li>
+        <li>Смарт-часы и браслеты</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Популярные товары</h2>
+      <p id="products-status">Загружаем товары…</p>
+      <button type="button" id="products-retry" class="is-hidden">Повторить</button>
+      <div class="items" id="featured-items"></div>
+    </section>
+    <template id="card-template">
+      <article class="card">
+        <figure>
+          <img src="img/logo.png" alt="Фото товара" width="600" height="400" loading="lazy">
+        </figure>
+        <h3><a href="product.html"></a></h3>
+        <p><strong class="card__price"></strong></p>
+        <p class="card__stock"></p>
+        <button type="button" class="card__btn">В корзину</button>
+      </article>
+    </template>
+  </main>
+  <footer class="site-footer">
+    <p>© Radmir E, магазин электроники</p>
+    <p>Все товары у меня в наличии нет</p>
+  </footer>
+</body>
+</html>
